@@ -685,7 +685,6 @@ if filereadable(globpath(&rtp, "plugged/enable-coc-plugin"))
         let g:coc_global_extensions =<< trim END
             coc-marketplace
             coc-json
-            coc-go
             coc-snippets
             @listenerri/coc-sh
             coc-markdownlint
