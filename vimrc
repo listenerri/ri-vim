@@ -687,7 +687,6 @@ if filereadable(globpath(&rtp, "plugged/enable-coc-plugin"))
             coc-json
             coc-snippets
             @listenerri/coc-sh
-            coc-markdownlint
             coc-pyright
         END
 
