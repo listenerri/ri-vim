@@ -1,4 +1,7 @@
 {
     "snippets.userSnippetsDirectory": "~/ri-vim/UltiSnips",
-    "snippets.ultisnips.pythonPrompt": false
+    "snippets.ultisnips.pythonPrompt": false,
+    "json.schemaDownload.trustedDomains": {
+      "https://www.schemastore.org": true
+    }
 }
