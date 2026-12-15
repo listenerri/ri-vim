@@ -75,17 +75,11 @@ filetype indent on
 " :syntax
 syntax on
 
-" 设置背景色模式为暗色
-" background
-set background=dark
-
-" 终端颜色数目为256(兼容更多的颜色主题)
-set t_Co=256
-
 " 颜色主题
 " 主题的设置应在语法高亮和类型检测后面,否则会出现一些问题
 " 执行版本管理之外的配置文件来设置主题，避免因为改完主题而提交代码
 " 主题配置文件的为HOME目录下的".vimrc-colorscheme"文件
+" 提示：此文件包含任意 vim 配置，不止是 colorscheme 命令
 if filereadable(glob("~/.vimrc-colorscheme"))
     source ~/.vimrc-colorscheme
 else
